@@ -1,6 +1,7 @@
 .navbar {
   background-color: #222;
   padding: 1rem;
+  display: flex;
 }
 
 .navbar a {
@@ -11,4 +12,9 @@
 
 .navbar a:hover {
   text-decoration: underline;
+}
+
+.score {
+  color: white;
+  margin: 0 auto;
 }
